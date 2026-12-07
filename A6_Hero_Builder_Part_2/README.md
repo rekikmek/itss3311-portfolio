@@ -16,7 +16,6 @@ This Python program allows users to create a hero by entering information. It ch
 3. Follow the instructions in the terminal.
 
 ## Screenshot
-![A6 Hero Builder Part 2](screenshot.png)
 
 ## Career Map Discussion
 
